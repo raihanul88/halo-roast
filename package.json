@@ -1,0 +1,7 @@
+{
+  "name": "halo-roast",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve ."
+  }
+}
